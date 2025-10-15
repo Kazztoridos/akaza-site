@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: calibri;
+}
+
+body{
+    overflow-x: hidden;
+}
+
+.logo{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.bg-video{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    z-index: 1;
+}
+
+#napis{
+    position: absolute;
+    top: 80%;
+    left: 18%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 2;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 190px;
+    font-weight: bold;
+    padding-bottom: 50px;
+    letter-spacing: 2px;
+}
+    #napis2 h3{
+    
+        z-index: 2;
+        color: white;
+        font-size: 65px;
+        text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+
+
+
+    }
+        #napis2 p{
+            
+            z-index: 2;
+            color: white;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+
+        }
+
+            #napis2{
+                position: absolute;
+                top: 20%;
+                left: 8%;
+                width: 30%;
+                padding: 20px;
+                border-radius: 20px;
+                border: 1px solid white;
+                background-color: rgba(0, 0, 0, 0.5);
+                color: white;
+                text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+                backdrop-filter: blur(5px);
+                z-index: 2;
+            }
+           
+
+#napis p{
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+#napis span{
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(150px);
+    animation: slideLetter 2.5s ease-out forwards;
+}
+    @keyframes slideLetter{
+        to{
+            opacity: 1;
+            transform: translateY(0px);
+        }
+    }
+
+.logo2 > img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.galeria img{
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+
+}   
+    
+    .galeria{
+            position: absolute;
+            bottom: -90%; 
+            left: 0;
+            width: 100%;
+            overflow: hidden;
+            z-index: 2; 
+    }
+
+    .slajd{
+          display: flex;
+    gap: 20px;
+    animation: przesuwania 25s linear infinite;
+    }
+        @keyframes przesuwania{
+        0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+    }
+
+.logo2{
+    position: relative;
+    width: 100%;
+    height: 100vh; 
+    overflow: hidden;
+    z-index: 1;
+}
